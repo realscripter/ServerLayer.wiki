@@ -1,15 +1,15 @@
-Welcome to the ServerLayer wiki!
-# ServerLayer Developer Wiki
+# Developer Wiki
 
-ServerLayer is a dependency for Minecraft projects. Your Paper plugin defines the gameplay and uses the ServerLayer API to show menus, HUDs, item models and effects in Minecraft. Players install the shared ServerLayer Fabric mod.
+Add ServerLayer as a dependency for your Paper project. Your plugin defines the gameplay and uses the ServerLayer API to tell the Fabric client what to show or play. Players approve the server content before the client downloads it.
 
-## Get started
+- [Getting started and Paper services](Paper-API)
+- [Content JAR format and all 14 entries](Content-JARs)
+- [Menus and controls](Menus-and-controls)
+- [HUD, effects and audio](HUD-and-effects)
+- [Items and models](Items-and-models)
+- [Troubleshooting and testing](Testing-and-troubleshooting)
+- [Licensing](https://github.com/realscripter/ServerLayer/blob/main/README.md#licensing)
 
-- [Install ServerLayer and connect your Paper plugin](https://github.com/realscripter/ServerLayer/blob/main/documentation/paper-api.md)
-- [Build a content JAR](https://github.com/realscripter/ServerLayer/blob/main/documentation/ui.md)
-- [Create menus and handle clicks](https://github.com/realscripter/ServerLayer/blob/main/documentation/menus.md)
-- [Add HUDs, music and effects](https://github.com/realscripter/ServerLayer/blob/main/documentation/presentation.md)
-- [Use custom items and models](https://github.com/realscripter/ServerLayer/blob/main/documentation/items.md)
-- [Test and troubleshoot](https://github.com/realscripter/ServerLayer/blob/main/documentation/troubleshooting.md)
+These pages cover the 0.4.0 feature set for Minecraft 26.2. Use matching versions of the Fabric mod, Paper plugin and Developer API.
 
-Use matching versions of the Paper plugin, Fabric mod and Developer API. Find them on the [Releases page](https://github.com/realscripter/ServerLayer/releases).
+[Downloads](https://github.com/realscripter/ServerLayer/releases) · [Roadmap](Roadmap)
