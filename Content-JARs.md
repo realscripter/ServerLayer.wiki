@@ -22,7 +22,7 @@ Write one entry per line. Separate fields with `|`. Empty lines and lines beginn
 | `progress: x, y, width, height, value, trackColor, fillColor` | Progress bar with value from 0 to 1000 |
 | `countdown: x, y, seconds, color` | Display timer, up to 86,400 seconds, starting when the menu opens |
 | `button: x, y, width, height, id, text` | Clickable button |
-| `checkbox: x, y, width, id, text, selected` | Checkbox starting at true or false |
+| `checkbox: x, y, width, height, id, selected` | Checkbox starting at true or false |
 | `choice: x, y, width, height, selected, options` | Cycles through 2–8 options. Selected is zero-based. Each option uses `id:label`, separated with semicolons |
 
 The table uses commas for readability. In the file, separate the entry name and each field with a pipe. Omit the final field for an item with no custom model. Action IDs are unique across the whole menu and range from 0 to 65,535. Content-JAR controls use the built-in click handler. Use the [Paper API](Paper-API) to attach gameplay actions.

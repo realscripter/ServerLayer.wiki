@@ -8,3 +8,6 @@
 - [Items and models](Items-and-models)
 - [Testing and troubleshooting](Testing-and-troubleshooting)
 - [Roadmap](Roadmap)
+
+- [Fabric extensions](Fabric-extensions)
+- [Supported classes](Supported-classes)

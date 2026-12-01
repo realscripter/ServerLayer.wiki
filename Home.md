@@ -13,3 +13,7 @@ Add ServerLayer as a dependency for your Paper project. Your plugin defines the 
 These pages cover the 0.4.0 feature set for Minecraft 26.2. Use matching versions of the Fabric mod, Paper plugin and Developer API.
 
 [Downloads](https://github.com/realscripter/ServerLayer/releases) · [Roadmap](Roadmap)
+
+## Fabric developers
+
+Use [Fabric extensions](Fabric-extensions) to connect an installed mod to server content. Find the public types in [Supported classes](Supported-classes).
